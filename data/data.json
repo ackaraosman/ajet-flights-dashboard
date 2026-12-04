@@ -2,7 +2,7 @@
   "meta": {
     "schema_version": 2,
     "airline_iata": "VF",
-    "last_run_utc": "2026-12-03T21:13:12.889Z",
+    "last_run_utc": "2026-12-04T10:50:36.369Z",
     "last_run_status": "ok",
     "last_run_error": null
   },
@@ -606,6 +606,10 @@
     {
       "date_utc": "2026-12-03",
       "flight_count": 711
+    },
+    {
+      "date_utc": "2026-12-04",
+      "flight_count": 671
     }
   ]
 }
